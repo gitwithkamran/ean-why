@@ -1,0 +1,13 @@
+{
+  "name": "ean-why",
+  "version": "0.1.0",
+  "description": "Check the barcode column (EAN, UPC, GTIN) of a catalogue CSV before you upload it, and see why each code will be rejected and what to write instead. Offline, zero dependencies.",
+  "bin": { "ean-why": "bin/ean-why.js" },
+  "main": "lib/ean-why.js",
+  "files": ["bin", "lib", "examples", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["ean", "gtin", "upc", "barcode", "catalogue", "csv", "marketplace", "amazon", "shopify", "lint", "cli"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/gitwithkamran/ean-why.git" }
+}
